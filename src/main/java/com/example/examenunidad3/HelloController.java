@@ -19,6 +19,8 @@ public class HelloController {
     private TextField Campo1;
     @FXML
     private TextField Campo2;
+    @FXML
+    private Label resultado;
 
     @FXML
     protected void onCirculo(){
@@ -27,6 +29,16 @@ public class HelloController {
         cuadrado.setVisible(false);
         Campo1.setVisible(true);
         Campo2.setVisible(false);
+    }
+
+    @FXML
+    protected  void Resultados(){
+        if (circulo.isVisible()){
+            double numero1 = Double.parseDouble(Campo1.getText());
+            double resultado2 = (numero1 * (3.14 * 3.14));
+            resultado.setText("Resultado"+ resultado2);
+
+        }
     }
 
     @FXML
@@ -61,10 +73,12 @@ public class HelloController {
         Campo2.setText("");
         Campo1.setVisible(false);
         Campo2.setVisible(false);
+        resultado.setText("");
     }
 
     @FXML
     protected void onCampo1(){
 
     }
+
 }
