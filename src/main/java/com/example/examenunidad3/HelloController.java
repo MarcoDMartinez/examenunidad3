@@ -1,0 +1,22 @@
+package com.example.examenunidad3;
+
+import javafx.fxml.FXML;
+import javafx.scene.control.Label;
+import javafx.scene.shape.Circle;
+import javafx.scene.shape.Rectangle;
+
+public class HelloController {
+    @FXML
+    private Label welcomeText;
+    @FXML
+    private Circle circulo;
+    @FXML
+    private Rectangle rectangulo;
+    @FXML
+    private Rectangle cuadrado;
+
+    @FXML
+    protected void onHelloButtonClick() {
+        welcomeText.setText("Welcome to JavaFX Application!");
+    }
+}
