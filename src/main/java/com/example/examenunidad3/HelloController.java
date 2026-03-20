@@ -25,6 +25,8 @@ public class HelloController {
         circulo.setVisible(true);
         rectangulo.setVisible(false);
         cuadrado.setVisible(false);
+        Campo1.setVisible(true);
+        Campo2.setVisible(false);
     }
 
     @FXML
@@ -32,6 +34,8 @@ public class HelloController {
         circulo.setVisible(false);
         rectangulo.setVisible(true);
         cuadrado.setVisible(false);
+        Campo1.setVisible(true);
+        Campo2.setVisible(true);
     }
 
     @FXML
@@ -39,6 +43,8 @@ public class HelloController {
         circulo.setVisible(false);
         rectangulo.setVisible(false);
         cuadrado.setVisible(true);
+        Campo1.setVisible(true);
+        Campo2.setVisible(false);
     }
 
     @FXML
@@ -53,5 +59,12 @@ public class HelloController {
         cuadrado.setVisible(false);
         Campo1.setText("");
         Campo2.setText("");
+        Campo1.setVisible(false);
+        Campo2.setVisible(false);
+    }
+
+    @FXML
+    protected void onCampo1(){
+
     }
 }
