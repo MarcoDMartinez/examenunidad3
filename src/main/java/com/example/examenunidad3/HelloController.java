@@ -2,6 +2,7 @@ package com.example.examenunidad3;
 
 import javafx.fxml.FXML;
 import javafx.scene.control.Label;
+import javafx.scene.control.TextField;
 import javafx.scene.shape.Circle;
 import javafx.scene.shape.Rectangle;
 
@@ -14,6 +15,10 @@ public class HelloController {
     private Rectangle rectangulo;
     @FXML
     private Rectangle cuadrado;
+    @FXML
+    private TextField Campo1;
+    @FXML
+    private TextField Campo2;
 
     @FXML
     protected void onCirculo(){
@@ -39,5 +44,14 @@ public class HelloController {
     @FXML
     protected void onHelloButtonClick() {
         welcomeText.setText("Welcome to JavaFX Application!");
+    }
+
+    @FXML
+    protected void onLimpiar(){
+        circulo.setVisible(false);
+        rectangulo.setVisible(false);
+        cuadrado.setVisible(false);
+        Campo1.setText("");
+        Campo2.setText("");
     }
 }

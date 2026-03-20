@@ -16,7 +16,7 @@
             <Button layoutX="409.0" layoutY="229.0" mnemonicParsing="false" onAction="#onCuadrado" text="Mostrar Cuadrado" />
             <Button layoutX="399.0" layoutY="123.0" mnemonicParsing="false" onAction="#onRectangulo" prefHeight="50.0" prefWidth="133.0" text="Mostrar Rectangulo" />
             <Button layoutX="36.0" layoutY="229.0" mnemonicParsing="false" text="Calcular Área" />
-            <Button layoutX="207.0" layoutY="269.0" mnemonicParsing="false" text="Limpiar" />
+            <Button layoutX="207.0" layoutY="269.0" mnemonicParsing="false" onAction="#onLimpiar" text="Limpiar" />
             <TextField fx:id="Campo1" layoutX="4.0" layoutY="104.0" />
             <TextField fx:id="Campo2" layoutX="4.0" layoutY="135.0" />
             <Label fx:id="resultado" layoutX="65.0" layoutY="180.0" />
