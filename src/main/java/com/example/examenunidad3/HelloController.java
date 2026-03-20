@@ -16,6 +16,27 @@ public class HelloController {
     private Rectangle cuadrado;
 
     @FXML
+    protected void onCirculo(){
+        circulo.setVisible(true);
+        rectangulo.setVisible(false);
+        cuadrado.setVisible(false);
+    }
+
+    @FXML
+    protected void onRectangulo(){
+        circulo.setVisible(false);
+        rectangulo.setVisible(true);
+        cuadrado.setVisible(false);
+    }
+
+    @FXML
+    protected void onCuadrado(){
+        circulo.setVisible(false);
+        rectangulo.setVisible(false);
+        cuadrado.setVisible(true);
+    }
+
+    @FXML
     protected void onHelloButtonClick() {
         welcomeText.setText("Welcome to JavaFX Application!");
     }

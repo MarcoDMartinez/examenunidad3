@@ -12,17 +12,17 @@
    <children>
       <Pane prefHeight="307.0" prefWidth="540.0">
          <children>
-            <Button layoutX="409.0" layoutY="14.0" mnemonicParsing="false" prefHeight="40.0" prefWidth="112.0" text="Mostrar Circulo" />
-            <Button layoutX="409.0" layoutY="229.0" mnemonicParsing="false" text="Mostrar Cuadrado" />
-            <Button layoutX="399.0" layoutY="123.0" mnemonicParsing="false" prefHeight="50.0" prefWidth="133.0" text="Mostrar Rectangulo" />
+            <Button layoutX="409.0" layoutY="14.0" mnemonicParsing="false" onAction="#onCirculo" prefHeight="40.0" prefWidth="112.0" text="Mostrar Circulo" />
+            <Button layoutX="409.0" layoutY="229.0" mnemonicParsing="false" onAction="#onCuadrado" text="Mostrar Cuadrado" />
+            <Button layoutX="399.0" layoutY="123.0" mnemonicParsing="false" onAction="#onRectangulo" prefHeight="50.0" prefWidth="133.0" text="Mostrar Rectangulo" />
             <Button layoutX="36.0" layoutY="229.0" mnemonicParsing="false" text="Calcular Área" />
             <Button layoutX="207.0" layoutY="269.0" mnemonicParsing="false" text="Limpiar" />
-            <TextField layoutX="4.0" layoutY="104.0" />
-            <TextField layoutX="4.0" layoutY="135.0" />
-            <Label layoutX="65.0" layoutY="180.0" text="Label" />
-            <Circle fill="DODGERBLUE" layoutX="314.0" layoutY="54.0" radius="39.0" stroke="BLACK" strokeType="INSIDE" />
-            <Rectangle arcHeight="5.0" arcWidth="5.0" fill="DODGERBLUE" height="50.0" layoutX="263.0" layoutY="123.0" stroke="BLACK" strokeType="INSIDE" width="103.0" />
-            <Rectangle arcHeight="5.0" arcWidth="5.0" fill="DODGERBLUE" height="56.0" layoutX="287.0" layoutY="214.0" stroke="BLACK" strokeType="INSIDE" width="55.0" />
+            <TextField fx:id="Campo1" layoutX="4.0" layoutY="104.0" />
+            <TextField fx:id="Campo2" layoutX="4.0" layoutY="135.0" />
+            <Label fx:id="resultado" layoutX="65.0" layoutY="180.0" />
+            <Circle fx:id="circulo" fill="DODGERBLUE" layoutX="314.0" layoutY="54.0" radius="39.0" stroke="BLACK" strokeType="INSIDE" visible="false" />
+            <Rectangle fx:id="rectangulo" arcHeight="5.0" arcWidth="5.0" fill="DODGERBLUE" height="50.0" layoutX="263.0" layoutY="123.0" stroke="BLACK" strokeType="INSIDE" visible="false" width="103.0" />
+            <Rectangle fx:id="cuadrado" arcHeight="5.0" arcWidth="5.0" fill="DODGERBLUE" height="56.0" layoutX="287.0" layoutY="214.0" stroke="BLACK" strokeType="INSIDE" visible="false" width="55.0" />
          </children>
       </Pane>
    </children>
