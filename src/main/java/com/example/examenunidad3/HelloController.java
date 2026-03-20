@@ -33,12 +33,40 @@ public class HelloController {
 
     @FXML
     protected  void Resultados(){
+
         if (circulo.isVisible()){
-            double numero1 = Double.parseDouble(Campo1.getText());
+
+            double numero1;
+
+            numero1 = Double.parseDouble(Campo1.getText());
+
             double resultado2 = (numero1 * (3.14 * 3.14));
             resultado.setText("Resultado"+ resultado2);
 
         }
+
+        if (rectangulo.isVisible()){
+
+            double numero1;
+            double numero2;
+
+            numero1 = Double.parseDouble(Campo1.getText());
+                numero2 = Double.parseDouble(Campo2.getText());
+
+                double resultado2 = (numero1 * numero2);
+                resultado.setText("Resultado"+ resultado2);
+
+        }
+
+        if (cuadrado.isVisible()) {
+
+            double numero1;
+            numero1 = Double.parseDouble(Campo1.getText());
+
+            double resultado2 = (numero1 * numero1);
+            resultado.setText("Resultado" + resultado2);
+        }
+
     }
 
     @FXML
